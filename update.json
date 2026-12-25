@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.1.2-dev",
-  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.1.2-dev/mary-farm-1.1.2-dev.apk",
-  "sha256": "d2641d8ac94be5aab5352e73e9a5e409db84a5dfb87bbb8dcae4b8608b0e24d2",
-  "sizeBytes": 3481222,
-  "notes": "Разметка зон стала проще и понятнее: без надписей и пунктира — цветные углы карманов, шевроны въезда/выезда, иконки продуктов и мини-бейджи действий ↑ (взять/загрузить) и ↓ (сдать/выгрузить); пиктограмма грузовика на парковке."
+  "versionCode": 29,
+  "versionName": "1.2.0-dev",
+  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.2.0-dev/mary-farm-1.2.0-dev.apk",
+  "sha256": "c312cb653170c8ea72292193032b3e440307bac471ddc54bb27ba3e16c0f6f06",
+  "sizeBytes": 5679074,
+  "notes": "Новый звук: красивая фоновая музыка, мягкий звук трактора, приятные сбор и срезка урожая (CC0). Исправлен руль на клавиатуре: A — влево, D — вправо."
 }
