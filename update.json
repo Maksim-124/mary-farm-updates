@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.3.0-dev",
-  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.3.0-dev/mary-farm-1.3.0-dev.apk",
-  "sha256": "9ee7d3911cde196b9d881254048e0970bf49380c9d9f18f6cb9d6ff22d51b6f6",
-  "sizeBytes": 5683618,
-  "notes": "Новая карта: левое заросшее поле, полевые дороги с колеёй трактора между полями, красивый луг и обновлённый производственный двор; исправлен артефакт рендера земли."
+  "versionCode": 31,
+  "versionName": "1.4.0-dev",
+  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.4.0-dev/mary-farm-1.4.0-dev.apk",
+  "sha256": "0bc58393a6ceae511f46cf42bba01a7075bbae6334fa5fffef9a380cf99d9190",
+  "sizeBytes": 5685506,
+  "notes": "Ветряная мельница на северном лугу с вращающимися парусами; левое заросшее поле вплотную к центральному, полевая дорога с широкими колеями и узкой травой между ними, расширенная и обновлённая карта."
 }
