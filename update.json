@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.0-dev",
-  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.2.0-dev/mary-farm-1.2.0-dev.apk",
-  "sha256": "c312cb653170c8ea72292193032b3e440307bac471ddc54bb27ba3e16c0f6f06",
-  "sizeBytes": 5679074,
-  "notes": "Новый звук: красивая фоновая музыка, мягкий звук трактора, приятные сбор и срезка урожая (CC0). Исправлен руль на клавиатуре: A — влево, D — вправо."
+  "versionCode": 30,
+  "versionName": "1.3.0-dev",
+  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.3.0-dev/mary-farm-1.3.0-dev.apk",
+  "sha256": "9ee7d3911cde196b9d881254048e0970bf49380c9d9f18f6cb9d6ff22d51b6f6",
+  "sizeBytes": 5683618,
+  "notes": "Новая карта: левое заросшее поле, полевые дороги с колеёй трактора между полями, красивый луг и обновлённый производственный двор; исправлен артефакт рендера земли."
 }
