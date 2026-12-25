@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.1.1-test",
-  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.1.1-test/mary-farm-1.1.1-test.apk",
-  "sha256": "8efc23dce26ad9d468124fd68a4cbb6a5450cc526efc09edaeb7519de6bd195a",
-  "sizeBytes": 3503067,
-  "notes": "Встроенный загрузчик обновлений, имя Mary Farm."
+  "versionCode": 26,
+  "versionName": "1.1.2-dev",
+  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.1.2-dev/mary-farm-1.1.2-dev.apk",
+  "sha256": "228de33716e3da036f3a4cee3ba2a4ebc870300665bcb3f3eb46a21569801ba1",
+  "sizeBytes": 3480886,
+  "notes": "Новая разметка зон приёма и выдачи: аккуратные пунктирные карманы, стрелки въезда и выезда, пиктограммы; убраны старые круги и шевроны."
 }
