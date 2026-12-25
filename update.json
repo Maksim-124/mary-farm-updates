@@ -1,0 +1,8 @@
+{
+  "versionCode": 25,
+  "versionName": "1.1.1-test",
+  "apkUrl": "https://github.com/Maksim-124/mary-farm-updates/releases/download/v1.1.1-test/mary-farm-1.1.1-test.apk",
+  "sha256": "8efc23dce26ad9d468124fd68a4cbb6a5450cc526efc09edaeb7519de6bd195a",
+  "sizeBytes": 3503067,
+  "notes": "Встроенный загрузчик обновлений, имя Mary Farm."
+}
